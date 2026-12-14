@@ -1,0 +1,1093 @@
+
+/* Shared colors and typography */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #F5F1E8;
+    color: #0A0E13;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: clamp(12px, 1.5vw, 20px);
+}
+
+.index {
+    --accent: #FEBA04;
+    --bar: #0A0E13;
+    --bar-text: #FEBA04;
+}
+
+.littleitaly {
+    --accent: #46543B;
+    --bar: #782D32;
+    --bar-text: #F5F1E8;
+}
+
+.chinatown {
+    --accent: #D4A843;
+    --bar: #A52B32;
+    --bar-text: #0A0E13;
+}
+
+.astoria {
+    --accent: #78866B;
+    --bar: #234B78;
+    --bar-text: #F5F1E8;
+}
+
+h1, h2, h3, .brand, .explore {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+}
+
+h1, h2, h3, p, figure {
+    margin: 0;
+}
+
+h1, h2, h3 {
+    text-transform: uppercase;
+    line-height: 1.15;
+    letter-spacing: .055em;
+}
+
+h1 {
+    font-size: clamp(36px, 8vw, 112px);
+}
+
+h2 {
+    font-size: clamp(23px, 4vw, 56px);
+}
+
+h3 {
+    font-size: clamp(20px, 3vw, 42px);
+}
+
+p {
+    line-height: 1.55;
+    text-transform: uppercase;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header, footer {
+    background: var(--bar);
+    color: var(--bar-text);
+    padding: 2.4% 2%;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 3px solid var(--accent);
+}
+
+.brand {
+    font-size: clamp(19px, 3.3vw, 46px);
+    font-variant: small-caps;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+    text-transform: uppercase;
+    font-size: .9em;
+}
+
+nav a {
+    border-bottom: 2px solid transparent;
+    padding-bottom: 4px;
+    transition: border-color .25s;
+}
+
+nav a:hover,
+nav a:focus-visible,
+nav a[aria-current] {
+    border-color: currentColor;
+}
+
+.index header nav a:not([aria-current]) {
+    color: #F5F1E8;
+}
+
+main {
+    max-width: 1440px;
+    margin: auto;
+    padding: 4% 2% 10%;
+    animation: appear .6s ease-out;
+}
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+.photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    transition: transform .35s, box-shadow .35s;
+}
+
+.photo:hover {
+    transform: scale(1.035);
+    box-shadow: 0 10px 24px #0003;
+    z-index: 2;
+}
+
+figcaption {
+    color: #616161;
+    text-transform: uppercase;
+    font-size: .8em;
+    letter-spacing: .1em;
+    margin-top: 12px;
+}
+
+.eyebrow {
+    letter-spacing: .13em;
+}
+
+footer {
+    border-top: 3px solid var(--accent);
+}
+
+footer h2 {
+    font-size: clamp(26px, 4.5vw, 62px);
+}
+
+footer p {
+    color: #F5F1E8;
+    font-size: .8em;
+    margin: 8px 0 30px;
+}
+
+footer nav {
+    justify-content: space-between;
+    max-width: 75%;
+}
+
+.footer-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: .7em;
+    text-transform: uppercase;
+    padding-top: 12px;
+    border-top: 1px solid var(--accent);
+    margin-top: 12px;
+}
+
+
+/* Home */
+
+.home-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2%;
+    align-items: start;
+    padding: 4% 0 12%;
+}
+
+.home-hero h1 {
+    font-size: 4.6vw;
+    margin-top: 0;
+    letter-spacing: .025em;
+}
+
+.button {
+    display: inline-block;
+    background: #0A0E13;
+    color: #FEBA04;
+    padding: 15px 20px;
+    margin-top: 5%;
+    text-transform: uppercase;
+    font-weight: 600;
+    transition: background .3s, color .3s;
+}
+
+.button:hover {
+    background: #FEBA04;
+    color: #0A0E13;
+}
+
+.hero-pictures {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 6%;
+    height: 47vw;
+    max-height: 660px;
+}
+
+.hero-pictures .skyline {
+    grid-row: span 2;
+    height: 84%;
+    align-self: center;
+}
+
+.section-intro {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 4%;
+}
+
+.section-intro p {
+    line-height: 1.9;
+    letter-spacing: .1em;
+}
+
+.neighborhood-grid {
+    display: grid;
+    grid-template-columns: 62% 31%;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.neighborhood-grid article:nth-child(2) {
+    margin-top: 12%;
+    text-align: center;
+}
+
+.neighborhood-grid article:first-child .photo {
+    aspect-ratio: 1.7;
+}
+
+.neighborhood-grid article:nth-child(2) .photo {
+    aspect-ratio: .8;
+}
+
+article h3 {
+    margin-top: 12px;
+}
+
+.explore {
+    display: inline-block;
+    text-transform: uppercase;
+    border-bottom: 3px solid #FEBA04;
+    transition: transform .25s;
+}
+
+.explore:hover {
+    transform: translateX(5px);
+}
+
+.astoria-card {
+    display: grid;
+    grid-template-columns: 30% 68%;
+    gap: 2%;
+    align-items: start;
+}
+
+.astoria-card p {
+    margin: 12px 0;
+}
+
+.astoria-card .photo {
+    aspect-ratio: 2.3;
+}
+
+
+/* Little Italy */
+
+.italy-title {
+    text-align: center;
+}
+
+.italy-title h1,
+.italy-story h2 {
+    color: #782D32;
+}
+
+.italy-title .eyebrow,
+.italy-story .eyebrow,
+.welcome {
+    color: #46543B;
+}
+
+.italy-title h1 {
+    font-size: clamp(40px, 10vw, 140px);
+    margin: 2% 0 1%;
+}
+
+.welcome {
+    font-style: italic;
+    font-size: 3.8vw;
+    margin: 1% 0;
+}
+
+.italy-hero {
+    aspect-ratio: 2.2;
+}
+
+.italy-story {
+    display: grid;
+    grid-template-columns: 44% 53%;
+    gap: 3%;
+    margin-top: 8%;
+    align-items: center;
+}
+
+.italy-story .photo {
+    aspect-ratio: .88;
+}
+
+.italy-story h2 {
+    margin: 4% 0 8%;
+}
+
+.italy-story p:last-child {
+    margin-top: 10%;
+}
+
+.italy-gallery {
+    display: grid;
+    grid-template-columns: 32% 36% 27%;
+    gap: 2%;
+    align-items: center;
+    margin-top: 4%;
+}
+
+.italy-gallery .photo {
+    aspect-ratio: 1.3;
+}
+
+.italy-gallery .photo:nth-child(2) {
+    aspect-ratio: 1;
+}
+
+
+/* Chinatown */
+
+.china-title {
+    margin: 3% 0 5%;
+}
+
+.china-title h1 {
+    font-size: clamp(40px, 11vw, 150px);
+    text-align: center;
+}
+
+.chinese {
+    display: block;
+    text-align: right;
+    color: #A52B32;
+    font-size: 1.7em;
+}
+
+.china-title p:last-child {
+    color: #A52B32;
+    margin: 2% 4%;
+}
+
+.china-gallery {
+    display: grid;
+    grid-template-columns: 58% 39%;
+    grid-template-rows: 1fr 1fr;
+    gap: 3%;
+    height: 64vw;
+    max-height: 880px;
+}
+
+.china-gallery .tall {
+    grid-row: span 2;
+}
+
+.chinatown figure {
+    margin: 0 5%;
+}
+
+.china-story {
+    border-top: 3px solid #D4A843;
+    margin: 4% 3% 0;
+    padding-top: 3%;
+}
+
+.china-story h2 {
+    color: #A52B32;
+    margin-bottom: 3%;
+}
+
+.china-story-grid {
+    display: grid;
+    grid-template-columns: 42% 56%;
+    gap: 2%;
+}
+
+.china-story-grid > .photo {
+    aspect-ratio: .76;
+}
+
+.china-story-grid > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.china-story-grid div .photo {
+    height: auto;
+    aspect-ratio: 1.6;
+}
+
+
+/* Astoria */
+
+.astoria main > .eyebrow {
+    color: #46543B;
+    margin-bottom: 4%;
+}
+
+.astoria-hero {
+    display: grid;
+    grid-template-columns: 47% 53%;
+    align-items: center;
+}
+
+.astoria-hero h1 {
+    position: relative;
+    z-index: 3;
+    width: max-content;
+    background: #F5F1E8;
+    padding-right: 15px;
+    font-size: clamp(40px, 11vw, 150px);
+    color: #234B78;
+}
+
+.astoria-hero h2,
+.taste h2 {
+    color: #234B78;
+    font-size: clamp(22px, 3.6vw, 50px);
+    margin-bottom: 5%;
+}
+
+.astoria-hero .photo {
+    aspect-ratio: .79;
+}
+
+.astoria-hero figcaption {
+    text-align: right;
+}
+
+.astoria-story {
+    border-top: 2px solid #78866B;
+    margin: 4% 2% 0;
+    padding-top: 4%;
+}
+
+.astoria-story > p {
+    color: #46543B;
+    margin-bottom: 5%;
+}
+
+.astoria-story-grid {
+    display: grid;
+    grid-template-columns: 33% 16% 23% 28%;
+    grid-template-rows: auto auto;
+    align-items: start;
+}
+
+.greek {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+    aspect-ratio: .73;
+}
+
+.taste {
+    grid-column: 3 / 5;
+    grid-row: 1;
+    padding: 8% 0 8% 3%;
+}
+
+.arabic {
+    grid-column: 2 / 4;
+    grid-row: 2;
+    border: 12px solid #F5F1E8;
+    aspect-ratio: .95;
+    z-index: 1;
+}
+
+.roots {
+    grid-column: 4;
+    grid-row: 2;
+    color: #46543B;
+    font-size: clamp(20px, 3.4vw, 46px);
+    padding-top: 10%;
+}
+
+
+/* Smaller screens */
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px;
+    }
+
+    main {
+        padding: 24px 16px 50px;
+    }
+
+    .home-hero,
+    .neighborhood-grid,
+    .astoria-card,
+    .italy-story,
+    .china-story-grid,
+    .astoria-hero {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .home-hero h1 {
+        margin-top: 0;
+    }
+
+    .hero-pictures {
+        height: 85vw;
+    }
+
+    .section-intro {
+        display: block;
+    }
+
+    .section-intro p {
+        margin-top: 15px;
+    }
+
+    .neighborhood-grid article:nth-child(2) {
+        margin-top: 0;
+        text-align: left;
+    }
+
+    .astoria-card {
+        margin-top: 24px;
+    }
+
+    .welcome {
+        font-size: 24px;
+    }
+
+    .china-gallery {
+        height: 80vw;
+    }
+
+    .astoria-hero h1 {
+        width: auto;
+    }
+
+    .astoria-story-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .greek,
+    .taste,
+    .arabic,
+    .roots {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .arabic {
+        border: 0;
+    }
+
+    footer nav {
+        max-width: 100%;
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+
+/* Final mockup refinements */
+
+body {
+    font-size: clamp(11px, 1.55vw, 22px);
+}
+
+header {
+    padding: 1.5% 2%;
+    border: 0;
+    align-items: baseline;
+}
+
+.brand {
+    font-size: clamp(18px, 3.4vw, 48px);
+}
+
+nav {
+    font-size: .95em;
+    gap: .85em;
+}
+
+.index header {
+    border-bottom: 1px solid #FEBA04;
+}
+
+.index nav a {
+    border-bottom: 0;
+}
+
+.index nav a:hover {
+    color: #FEBA04;
+}
+
+.index footer {
+    border-top: 1px solid #F5F1E8;
+}
+
+.index .footer-line {
+    border-color: #F5F1E8;
+}
+
+footer {
+    padding: 1% 2%;
+}
+
+body:not(.index) footer {
+    border: 0;
+}
+
+body:not(.index) .footer-line {
+    margin: 0;
+    padding: .8% 0;
+    font-size: .65em;
+    letter-spacing: .07em;
+}
+
+.littleitaly .footer-line {
+    border: 0;
+}
+
+.chinatown .footer-line {
+    border-color: #D4A843;
+}
+
+.astoria .footer-line {
+    border-color: #78866B;
+}
+
+.photo {
+    height: auto;
+    min-width: 0;
+    min-height: 0;
+}
+
+.home-hero {
+    grid-template-columns: 51% 47%;
+    padding-bottom: 9%;
+}
+
+.home-hero h1 {
+    font-size: clamp(24px, 4.45vw, 64px);
+}
+
+.home-hero p {
+    font-size: .88em;
+    letter-spacing: .035em;
+}
+
+.hero-pictures {
+    height: auto;
+    max-height: none;
+    grid-template-rows: auto auto;
+    gap: 5%;
+    align-items: start;
+}
+
+.hero-pictures .skyline {
+    height: auto;
+    width: 100%;
+    object-fit: contain;
+}
+
+.hero-pictures .photo {
+    max-width: 100%;
+}
+
+.section-intro h2 {
+    font-size: clamp(24px, 4.2vw, 60px);
+}
+
+.section-intro p {
+    font-size: .85em;
+}
+
+.neighborhood-grid article:nth-child(2) .explore {
+    display: table;
+    margin-right: auto;
+}
+
+.neighborhood-grid article p,
+.astoria-card p {
+    font-size: .86em;
+    letter-spacing: .045em;
+}
+
+.astoria-card {
+    margin-top: 1%;
+}
+
+.italy-title h1 {
+    font-size: clamp(36px, 9.5vw, 136px);
+}
+
+.italy-title p,
+.eyebrow,
+figcaption {
+    letter-spacing: .13em;
+}
+
+.italy-hero {
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+.italy-story h2 {
+    font-size: clamp(22px, 4vw, 56px);
+    letter-spacing: .07em;
+}
+
+.italy-story div > p:not(.eyebrow),
+.china-story-grid p,
+.taste p {
+    font-size: .85em;
+    letter-spacing: .045em;
+    line-height: 1.65;
+}
+
+.italy-gallery {
+    grid-template-columns: 32% 36% 27%;
+    align-items: end;
+}
+
+.italy-gallery .photo {
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    margin-bottom: 8%;
+}
+
+.italy-gallery .photo:nth-child(2) {
+    aspect-ratio: auto;
+    margin-bottom: 0;
+}
+
+.china-title {
+    margin: 0 0 4%;
+}
+
+.china-title h1 {
+    font-size: clamp(32px, 10.8vw, 150px);
+    letter-spacing: .065em;
+    margin-top: 4%;
+}
+
+.last-letter {
+    position: relative;
+    display: inline-block;
+}
+
+.chinese {
+    position: absolute;
+    right: 0;
+    bottom: 98%;
+    font-family: Montserrat, Arial, sans-serif;
+    font-weight: 400;
+    font-size: .28em;
+    white-space: nowrap;
+    letter-spacing: 0;
+    line-height: 1;
+}
+
+.china-title p:last-child {
+    font-size: .85em;
+    letter-spacing: .12em;
+}
+
+.china-gallery {
+    height: auto;
+    max-height: none;
+    aspect-ratio: 1.52;
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4%;
+}
+
+.china-gallery .photo {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.china-story {
+    border-top-width: 1px;
+    padding-top: 2%;
+    margin-top: 3%;
+}
+
+.china-story h2 {
+    font-size: clamp(24px, 4vw, 56px);
+}
+
+.china-story-grid > .photo {
+    height: auto;
+    aspect-ratio: .85;
+    object-fit: cover;
+}
+
+.china-story-grid div .photo {
+    aspect-ratio: 1.8;
+}
+
+.astoria-hero h1 {
+    font-size: clamp(36px, 10.5vw, 145px);
+}
+
+.astoria-hero h2 {
+    font-size: clamp(20px, 3.5vw, 49px);
+}
+
+.astoria-hero p {
+    font-size: .88em;
+    letter-spacing: .05em;
+    max-width: 94%;
+}
+
+.astoria-hero .photo {
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+.astoria-story {
+    border-top-width: 1px;
+    padding-top: 3%;
+}
+
+.astoria-story-grid {
+    grid-template-columns: 34% 17% 22% 27%;
+    grid-template-rows: auto auto;
+}
+
+.greek {
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+.taste {
+    padding: 8% 0 6% 2%;
+}
+
+.taste h2 {
+    font-size: clamp(18px, 3.15vw, 44px);
+}
+
+.arabic {
+    aspect-ratio: auto;
+    object-fit: contain;
+    border: 8px solid #F5F1E8;
+    align-self: start;
+}
+
+.roots {
+    font-size: clamp(17px, 3vw, 42px);
+}
+
+
+@media (max-width: 650px) {
+
+    header {
+        align-items: flex-start;
+        padding: 16px;
+    }
+
+    .home-hero,
+    .astoria-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-pictures {
+        height: auto;
+    }
+
+    .astoria-story-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .china-title h1 {
+        font-size: 10vw;
+    }
+
+    .astoria-hero h1 {
+        width: auto;
+    }
+
+}
+
+
+/* Astoria overlapping images */
+
+@media (min-width: 651px) {
+
+    .astoria-story-grid {
+        display: block;
+        position: relative;
+        aspect-ratio: 1.30;
+    }
+
+    .astoria-story-grid .greek {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 50%;
+        height: 91%;
+        object-fit: cover;
+        z-index: 0;
+    }
+
+    .astoria-story-grid .taste {
+        position: absolute;
+        top: 6%;
+        left: 51%;
+        width: 49%;
+        padding: 0;
+    }
+
+    .astoria-story-grid .taste h2 {
+        font-size: clamp(16px, 3.1vw, 43px);
+        letter-spacing: .035em;
+    }
+
+    .astoria-story-grid .taste p {
+        margin-left: 3%;
+        font-size: .79em;
+    }
+
+    .astoria-story-grid .arabic {
+        position: absolute;
+        top: 46%;
+        left: 33.5%;
+        width: 39%;
+        height: 54%;
+        border: 0;
+        outline: 10px solid #F5F1E8;
+        object-fit: cover;
+        object-position: center;
+        z-index: 3;
+    }
+
+    .astoria-story-grid .roots {
+        position: absolute;
+        top: 53%;
+        left: 75%;
+        width: 25%;
+        padding: 0;
+        font-size: clamp(15px, 2.8vw, 39px);
+        letter-spacing: .025em;
+    }
+
+    .astoria-story-grid .greek:hover {
+        z-index: 2;
+    }
+
+    .astoria-story-grid .arabic:hover {
+        z-index: 4;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .astoria-story-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .astoria-story-grid .greek,
+    .astoria-story-grid .arabic,
+    .astoria-story-grid .taste,
+    .astoria-story-grid .roots {
+        grid-column: auto;
+        grid-row: auto;
+        position: static;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        border: 0;
+    }
+
+}
+
+
+/* Home hero focus */
+
+.index .brand {
+    font-size: 32px;
+}
+
+.index header nav {
+    font-size: 16px;
+}
+
+.index main {
+    padding-top: 5%;
+}
+
+@media (min-width: 651px) {
+
+    .home-hero {
+        padding-top: 1%;
+        grid-template-columns: 48% 50%;
+        align-items: center;
+    }
+
+    .home-hero h1 {
+        font-size: 4.6vw;
+        margin-top: 0;
+        letter-spacing: .025em;
+    }
+
+    .hero-pictures .skyline {
+        align-self: center;
+        margin-top: 0;
+    }
+
+}
